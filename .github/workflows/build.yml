@@ -1,0 +1,29 @@
+name: Compilar addon
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Descargar The Awakening
+        run: |
+          mkdir -p libs
+          curl -fL -o "libs/awakened-1.26.4+1.21.1.jar" "https://cdn.modrinth.com/data/xcHINtEG/versions/TqanBii3/awakened-1.26.4%2B1.21.1.jar"
+
+      - name: Compilar
+        run: bash gradlew build --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: awakened_subaru
+          path: build/libs/*.jar
