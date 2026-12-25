@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="awakened_subaru"
+version="0.1.0"
+displayName="Awakened: Subaru"
+description="Addon de The Awakening: poder de Regreso de la Muerte."
+
+[[dependencies.awakened_subaru]]
+modId="awakened"
+type="required"
+versionRange="[1.26.4,1.27)"
+ordering="AFTER"
+side="BOTH"

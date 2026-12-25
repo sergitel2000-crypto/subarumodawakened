@@ -1,0 +1,15 @@
+{
+  "power.awakened.subaru": "Subaru",
+  "power.awakened.subaru.desc": "Return by Death and the Authorities.",
+  "awakened.subaru.pending": "Ability still in development",
+  "ability.awakened.subaru_guiltywhip": "Guiltywhip",
+  "ability.awakened.subaru_guiltywhip.desc": "Bind or pull enemies and grapple to blocks.",
+  "ability.awakened.subaru_shamac": "Shamak",
+  "ability.awakened.subaru_shamac.desc": "Blind and disorient enemies.",
+  "ability.awakened.subaru_providence": "Invisible Providence",
+  "ability.awakened.subaru_providence.desc": "A short-range unseen hand, paid for with your health.",
+  "ability.awakened.subaru_cor_leonis": "Cor Leonis",
+  "ability.awakened.subaru_cor_leonis.desc": "Locate allies and take on their burdens.",
+  "ability.awakened.subaru_emm": "E.M.M.",
+  "ability.awakened.subaru_emm.desc": "Beatrice's barrier that nullifies damage."
+}

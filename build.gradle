@@ -1,0 +1,14 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+version = '0.1.0'
+group = 'dev.addon.subaru'
+base { archivesName = 'awakened_subaru' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge { version = '21.1.268' }
+dependencies {
+    // Coloca aquí tu jar de The Awakening (ver LEEME.txt)
+    compileOnly files('libs/awakened-1.26.4+1.21.1.jar')
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

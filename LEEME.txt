@@ -1,0 +1,13 @@
+FASE 1: el poder "subaru" con sus 5 habilidades vacías. Sin compilar ni probar todavía.
+
+1. Instala el JDK 21.
+2. Copia tu jar de The Awakening a la carpeta libs/ y llámalo exactamente:
+   awakened-1.26.4+1.21.1.jar
+3. Abre una terminal en esta carpeta:
+   Windows:    gradlew.bat build
+   Linux/Mac:  sh gradlew build
+4. El addon queda en build/libs/awakened_subaru-0.1.0.jar
+5. Ponlo en la carpeta mods de una instancia NeoForge 1.21.1 (21.1.219 o más),
+   junto con The Awakening, Curios y Player Animation Library.
+
+Si algo falla, copia el error completo (o el archivo latest.log).
